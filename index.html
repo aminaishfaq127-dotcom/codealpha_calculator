@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Calculator</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="wrapper">
+
+    <div class="calc">
+
+      <!-- Display -->
+      <div class="display">
+        <div class="expression" id="expression"></div>
+        <div class="value" id="display">0</div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="grid">
+
+        <button class="btn clear" data-action="clear">
+          <span class="btn-label">AC</span>
+        </button>
+
+        <button class="btn clear" data-action="sign">
+          <span class="btn-label">+/-</span>
+        </button>
+
+        <button class="btn clear" data-action="percent">
+          <span class="btn-label">%</span>
+        </button>
+
+        <button class="btn op" data-action="op" data-op="÷">
+          <span class="btn-label">÷</span>
+        </button>
+
+        <button class="btn" data-action="num" data-num="7">
+          <span class="btn-label">7</span>
+        </button>
+
+        <button class="btn" data-action="num" data-num="8">
+          <span class="btn-label">8</span>
+        </button>
+
+        <button class="btn" data-action="num" data-num="9">
+          <span class="btn-label">9</span>
+        </button>
+
+        <button class="btn op" data-action="op" data-op="×">
+          <span class="btn-label">×</span>
+        </button>
+
+        <button class="btn" data-action="num" data-num="4">
+          <span class="btn-label">4</span>
+        </button>
+
+        <button class="btn" data-action="num" data-num="5">
+          <span class="btn-label">5</span>
+        </button>
+
+        <button class="btn" data-action="num" data-num="6">
+          <span class="btn-label">6</span>
+        </button>
+
+        <button class="btn op" data-action="op" data-op="−">
+          <span class="btn-label">−</span>
+        </button>
+
+        <button class="btn" data-action="num" data-num="1">
+          <span class="btn-label">1</span>
+        </button>
+
+        <button class="btn" data-action="num" data-num="2">
+          <span class="btn-label">2</span>
+        </button>
+
+        <button class="btn" data-action="num" data-num="3">
+          <span class="btn-label">3</span>
+        </button>
+
+        <button class="btn op" data-action="op" data-op="+">
+          <span class="btn-label">+</span>
+        </button>
+
+        <button class="btn zero" data-action="num" data-num="0">
+          <span class="btn-label">0</span>
+        </button>
+
+        <button class="btn" data-action="decimal">
+          <span class="btn-label">.</span>
+        </button>
+
+        <button class="btn eq" data-action="equals">
+          <span class="btn-label">=</span>
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="hint">
+      Keyboard supported · + − × ÷ Enter Backspace
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
